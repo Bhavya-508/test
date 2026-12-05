@@ -29,9 +29,9 @@
         btn.onclick = function() {
             let h2 = document.createElement('h2');
             h2.innerText = inp.value;
-            h2.style.color = "red";
+            h2.style.color = "bluegit ";
             h2.style.backgroundColor = "#f0f0f0";
-            h2.style.padding = "20px";
+            h2.style.padding = "10px";
             h2.style.width = "200px";
             h2.style.textAlign = "center";
             main.append(h2);
